@@ -1,0 +1,15 @@
+{
+  "event_name": "TokenCreated",
+  "transaction_hash": "ea775c131020ad1d729009a1f302516c859cb8dc10d3f122cfaca945fbfc1730",
+  "block_number": 14310608,
+  "log_index": 5,
+  "contract_address": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+  "token_address": "0x9f1ac54BEF0DD2f6f3462EA0fa94fC62300d3a8e",
+  "creator_address": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "token_name": "name",
+  "token_symbol": "symbol",
+  "description": "description",
+  "image_url": "img",
+  "timestamp": 1755848921,
+  "timestamp_readable": "2025-08-22 15:48:41"
+}
