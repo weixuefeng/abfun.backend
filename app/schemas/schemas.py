@@ -28,7 +28,7 @@ class TokenBase(BaseSchema):
     name: str = Field(..., min_length=1, max_length=100)
     symbol: str = Field(..., min_length=1, max_length=20)
     description: Optional[str] = Field(None, max_length=1000)
-    image_url: Optional[str] = Field(None, max_length=500)
+    image_url: Optional[str] = Field(None, max_length=12500)
     website: Optional[str] = Field(None, max_length=200)
     twitter: Optional[str] = Field(None, max_length=200)
     telegram: Optional[str] = Field(None, max_length=200)

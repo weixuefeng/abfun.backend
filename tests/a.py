@@ -13,9 +13,9 @@ import json
 from typing import Dict, Any, List
 
 # 配置信息
-RPC_URL = "https://rpc.core.testnet.ab.org/"
+RPC_URL = "http://127.0.0.1:8545/"
 CHAIN_ID = 26888
-TRANSACTION_HASH = "0xea775c131020ad1d729009a1f302516c859cb8dc10d3f122cfaca945fbfc1730"
+TRANSACTION_HASH = "0x352c7d9bfe9dfde9b836810801dd0ca5863704ad18e99a0b35b1bfeb3f3cf527"
 
 # 完整的 ABI - 仅包含 TokenCreated 事件相关部分
 CONTRACT_ABI = [
